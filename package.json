@@ -1,0 +1,31 @@
+{
+  "name": "alcek",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "build:apk": "eas build -p android --profile preview"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.1.1",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/bottom-tabs": "^6.5.20",
+    "@react-navigation/native": "^6.1.17",
+    "@react-navigation/stack": "^6.3.29",
+    "babel-preset-expo": "^55.0.17",
+    "expo": "^55.0.15",
+    "expo-status-bar": "^55.0.5",
+    "react": "19.2.0",
+    "react-native": "0.83.4",
+    "react-native-chart-kit": "^6.12.0",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-svg": "15.15.3",
+    "react-native-vector-icons": "^10.1.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0"
+  }
+}
